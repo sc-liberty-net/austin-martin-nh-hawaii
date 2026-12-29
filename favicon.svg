@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Favicon for Austin Martin, New Hampshire & Hawaii: a timeline with one entry marked in gold, as votes are on the page. -->
+  <rect width="64" height="64" rx="12" fill="#13213C"/>
+  <path d="M17 9v46" stroke="#A3AFC4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M30 14h22M30 50h16" stroke="#F5F1E8" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="17" cy="32" r="10" fill="#E2B13C" stroke="#13213C" stroke-width="4"/>
+  <path d="M34 32h20" stroke="#E2B13C" stroke-width="9" stroke-linecap="round"/>
+</svg>
