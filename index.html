@@ -388,6 +388,7 @@ footer{gap:1rem}
 /* ---- depth (tools/depth/martin-nh-hawaii.css) ---- */
 /* Austin Martin, New Hampshire & Hawaii: tiles, cards and the filter raised off the sheet; legend, quotes, tables and folded lists sunk.
    Gap entries stay flat and dashed: they stand for something that isn't there. Recipe: tools/depth/DEPTH-PASS.md */
+@media screen{ /* the colours too: outside it they undid the white panels on paper */
 :root{
   --panel:#22355a;
   --lit:inset 0 1px 0 rgba(168,198,238,.14);
@@ -404,7 +405,6 @@ footer{gap:1rem}
   --lift-sm:0 1px 2px rgba(19,33,60,.12),0 8px 16px -8px rgba(19,33,60,.3);
   --well:inset 0 1px 3px rgba(19,33,60,.2);
 }
-@media screen{
   :root[data-look="light"] body{background:#f5f1e8}
   .sheet{box-shadow:var(--lit),var(--lift)}
   .card,.filter{box-shadow:var(--lit),var(--ringed),var(--lift)}
